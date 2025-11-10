@@ -1,0 +1,25 @@
+body {
+  background-color: blue;
+}
+
+h1 {
+  color: white;
+}
+
+.father {
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: tomato;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
