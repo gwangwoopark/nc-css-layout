@@ -1,25 +1,40 @@
 body {
-  background-color: blue;
-}
+  margin: 0;
 
-h1 {
-  color: white;
-}
-
-.father {
+  display: grid;
   height: 100vh;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-around;
-  align-items: center;
+  /* grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 2fr 1fr; */
+
+
+  /* grid-template-areas: "header header header header"
+                       "content content content menu"
+                       "footer footer footer footer";
+   */
+  grid-template: "header header header header" 100px
+                "content content content menu" 10fr
+                "footer footer footer footer" 50px / 1fr 1fr 1fr 1fr;
 }
 
-.box {
-  width: 200px;
-  height: 200px;
+.header { 
   background-color: tomato;
-  text-align: center;
+  grid-area: header;
+}
+
+.section {
   display: flex;
   justify-content: center;
   align-items: center;
+  background-color: aqua;
+  grid-area: content;
+}
+
+.aside {
+  background-color: green;
+  grid-area: menu;
+}
+
+.footer {
+  background-color: yellow;
+  grid-area: footer;
 }
